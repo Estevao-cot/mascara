@@ -1,0 +1,29 @@
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  display: grid;
+  justify-content: center;
+  align-items: center;
+
+}
+#Thebox{
+  height: 41vh;
+  width: 95%;
+  background-color:rgb(58, 94, 147);
+  display: grid;
+  grid-template-columns: 5fr ;
+  grid-template-rows: 80px ;
+
+}
+#Thebox label{
+  font-size: 20px;
+  font-family: Georgia, Times, serif;
+  color: white;
+}
+.ebmaixo{
+    background-color:aqua;
+    padding: 80%;
+}
+

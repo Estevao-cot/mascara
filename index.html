@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <form action="">
+        <div id="Thebox">
+            <label>Coloque seus dados:</label><br>
+            <input type="text" name="login" id="cep" placeholder="CEP" oninput=mascara_cep() maxlength="10">
+            <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+            <input type="text" name="login" id="telefas" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+            <input type="text" name="login" id="cnpj" placeholder="CNPJ" oninput=mascara_cnpj() maxlength="18">
+            <input type="text" name="login" id="codiguinho" placeholder="CÓDIGO" oninput=mascara_cod() maxlength="20" >
+            <input name="text" name="login" id="nome"placeholder="NOME">
+            <input name="text" name="login" id="ender"placeholder="ENDEREÇO">
+            <div class="log"></div>
+        </div>
+    </form>
+   
+  <div class="embaixo">
+    <form action="enviado.html">
+        <input type="submit" value="ENVIAR"/>
+    </form>
+  </div>
+</body>
+</html>
